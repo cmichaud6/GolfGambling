@@ -1,0 +1,5 @@
+# Ignore Streamlit secrets so API keys don't leak to GitHub
+.streamlit/
+
+# Ignore Python cache files
+__pycache__/
